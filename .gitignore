@@ -14,7 +14,6 @@ venv/
 env/
 
 # Environment secrets — NEVER commit this
-.env
 
 # Database file
 *.db
@@ -25,10 +24,11 @@ env/
 uploads/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 
 # OS
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
